@@ -121,6 +121,7 @@
           <target>${maven.compiler.target}</target>
           <compilerArgs>
             <arg>-Xlint:all,-options,-path,-processing</arg>
+            <!-- Preserve method and constructor parameter names for reflection -->
             <arg>-parameters</arg>
               <!--
             <arg>-verbose</arg>
